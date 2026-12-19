@@ -16,9 +16,14 @@ Xcode 27 ships a set of Agent Skills written by Apple for its coding agent integ
 | `audit-xcode-security-settings` | Auditing and enabling security build settings, from compiler warnings and static analyzer checkers to Enhanced Security. |
 | `building-document-based-swiftui-applications` | Building document-based SwiftUI apps with the new `Document` protocol, and migrating existing ones. |
 | `device-interaction` | Checking app behavior on a device or simulator through screenshots, the UI hierarchy, and touch input. |
-| `modernize-tests` | Migrating from XCTest to Swift Testing, or adopting newer Swift Testing features. |
+| `foundation-models-specialist` | Using Apple's language models from Swift with `FoundationModels`, including `LanguageModelSession`, prompting, `@Generable` structured output, tool calling, and on-device versus server models. |
+| `macos-touch-gestures` | Adding and fixing direct touch support in macOS apps alongside mouse input, covering `NSGestureRecognizer`, hover, long press, drags, and multitouch. |
+| `modernize-tests` | Migrating XCTest and XCUIAutomation suites to Swift Testing, or adopting newer Swift Testing patterns. |
+| `siri-app-integration` | Integrating an app with Siri's model with `@AppIntent(.tool)`, `@AppEntity(.generable)`, entity properties, `Skills.skillsbundle`, and `sirimetadataanalyzer`. |
+| `siri-evaluations` | Writing, running, and analyzing `SiriEvaluations` tests to measure how Siri chooses and fills in an app's App Intents and diagnose failing scenarios. |
 | `swiftui-specialist` | SwiftUI best practices for data flow, environment, `ForEach` identity, animation, localization, and soft-deprecated APIs. |
 | `swiftui-whats-new-27` | SwiftUI APIs new in the 2027 releases, such as the `@State` macro, reorderable containers, and toolbar changes. |
+| `xctrace` | Profiling, performance analysis, and hang triage with `xctrace`, Apple's command-line interface to Instruments, including capturing and reading `.trace` and `.atrc` files. |
 
 ## Export your own skills (recommended)
 
